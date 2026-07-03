@@ -1,26 +1,18 @@
-/*
- * SPDX-FileCopyrightText: 2025 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.evolution;
 
-import android.net.Uri;
 import android.content.Context;
+import android.net.Uri;
 import android.os.Bundle;
-
 import com.android.internal.telephony.IIntegerConsumer;
-
-import com.oplus.evolution.NetworklessDevice;
 import com.oplus.internal.evolution.INetworklessCallback;
 import com.oplus.internal.evolution.INetworklessConsumer;
-
 import java.util.List;
-
+/* loaded from: classes.dex */
 public class NetworklessManager {
     private static NetworklessManager sInstance = null;
 
-    public NetworklessManager(Context context) {}
+    public NetworklessManager(Context context) {
+    }
 
     public static NetworklessManager getInstance(Context context) {
         if (sInstance == null) {
@@ -29,80 +21,81 @@ public class NetworklessManager {
         return sInstance;
     }
 
-    public int getCallState(String subId) {
+    public int getCallState(String str) {
         return 0;
     }
 
-    public boolean getCommunictionForSub(String subId, int type) {
+    public boolean getCommunictionForSub(String str, int i) {
         return false;
     }
 
-    public List<NetworklessDevice> getCurrentScanDevice(String subId) {
+    public List<NetworklessDevice> getCurrentScanDevice(String str) {
         return null;
     }
 
-    public String getMsisdnHash(String subId, int a, int b, int c) {
+    public String getMsisdnHash(String str, int i, int i2, int i3) {
         return null;
     }
 
-    public String getNickName(String subId) {
+    public String getNickName(String str) {
         return null;
     }
 
-    public int getOperatingMode(String subId) {
+    public int getOperatingMode(String str) {
         return 0;
     }
 
-    public boolean isNetworklessEnable(String subId) {
+    public boolean isNetworklessEnable(String str) {
         return false;
     }
 
-    public void placeNetworklessCall(String subId, String caller, String callee, String token,
-            String extInfo, IIntegerConsumer consumer) {}
+    public void placeNetworklessCall(String str, String str2, String str3, String str4, String str5, IIntegerConsumer iIntegerConsumer) {
+    }
 
-    public boolean registerNetworklessCallback(String subId, int[] eventList,
-            INetworklessCallback callback) {
+    public boolean registerNetworklessCallback(String str, int[] iArr, INetworklessCallback iNetworklessCallback) {
         return false;
     }
 
-    public void sendRawMessage(String subId, long token, String dest, int msgType,
-            Bundle bundle, byte[] payload, INetworklessConsumer consumer) {}
+    public void sendRawMessage(String str, long j, String str2, int i, Bundle bundle, byte[] bArr, INetworklessConsumer iNetworklessConsumer) {
+    }
 
-    public void sendRawMessageUri(String subId, long token, String dest, int msgType,
-            Bundle bundle, Uri uri, INetworklessConsumer consumer) {}
+    public void sendRawMessageUri(String str, long j, String str2, int i, Bundle bundle, Uri uri, INetworklessConsumer iNetworklessConsumer) {
+    }
 
-    public void sendTextMessage(String subId, long token, String dest, int msgType, String text,
-            INetworklessConsumer consumer) {}
+    public void sendTextMessage(String str, long j, String str2, int i, String str3, INetworklessConsumer iNetworklessConsumer) {
+    }
 
-    public void setAudioParameters(String params) {}
+    public void setAudioParameters(String str) {
+    }
 
-    public boolean setCommunictionForSub(String subId, int type, boolean enabled) {
+    public boolean setCommunictionForSub(String str, int i, boolean z) {
         return false;
     }
 
-    public boolean setNetworklessEnable(String subId, boolean enabled) {
+    public boolean setNetworklessEnable(String str, boolean z) {
         return false;
     }
 
-    public boolean setNickName(String subId, String name) {
+    public boolean setNickName(String str, String str2) {
         return false;
     }
 
-    public boolean setOperatingMode(String subId, int mode) {
+    public boolean setOperatingMode(String str, int i) {
         return false;
     }
 
-    public boolean startScanDevices(String subId) {
+    public boolean startScanDevices(String str) {
         return false;
     }
 
-    public void stimulateBlr(String subId) {}
+    public void stimulateBlr(String str) {
+    }
 
-    public boolean stopScanDevices(String subId) {
+    public boolean stopScanDevices(String str) {
         return false;
     }
 
-    public boolean unregisterNetworklessCallback(String subId, INetworklessCallback callback) {
+    public boolean unregisterNetworklessCallback(String str, INetworklessCallback iNetworklessCallback) {
         return false;
     }
 }

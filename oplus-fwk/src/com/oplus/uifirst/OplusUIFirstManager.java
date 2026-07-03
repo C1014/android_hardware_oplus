@@ -1,10 +1,5 @@
-/*
- * SPDX-FileCopyrightText: 2025 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.uifirst;
-
+/* loaded from: classes.dex */
 public class OplusUIFirstManager implements IOplusUIFirstManager {
     private static OplusUIFirstManager sInstance = null;
 
@@ -13,5 +8,8 @@ public class OplusUIFirstManager implements IOplusUIFirstManager {
             sInstance = new OplusUIFirstManager();
         }
         return sInstance;
+    }
+
+    public void setUxThreadValue(int i, int i2, String str) {
     }
 }

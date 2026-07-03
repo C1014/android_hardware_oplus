@@ -1,49 +1,57 @@
-/*
- * SPDX-FileCopyrightText: 2025 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.osense;
 
 import android.os.Bundle;
 import android.view.MotionEvent;
-
+/* loaded from: classes.dex */
 public class OsenseResClient {
-    public static OsenseResClient get(Class clazz) {
+    public static OsenseResClient get(Class cls) {
         return new OsenseResClient();
     }
 
-    public void requestSysResource(int eventId, Bundle extra) {}
+    public void requestSysResource(int i, Bundle bundle) {
+    }
 
-    public void releaseSysResource(int eventId) {}
+    public void releaseSysResource(int i) {
+    }
 
-    public long osenseSetSceneAction(Object request) {
+    public long osenseSetSceneAction(Object obj) {
         return 0L;
     }
 
-    public void osenseClrSceneAction(long handle) {}
+    public void osenseClrSceneAction(long j) {
+    }
 
-    public void osenseSetNotification(Object request) {}
+    public void osenseSetNotification(Object obj) {
+    }
 
-    public void osenseSetCtrlData(Object request) {}
+    public void osenseSetCtrlData(Object obj) {
+    }
 
-    public void osenseClrCtrlData() {}
+    public void osenseClrCtrlData() {
+    }
 
-    public void reportKeyThread(String threadName, int tid, int supportedEventId, Bundle extra) {}
+    public void reportKeyThread(String str, int i, int i2, Bundle bundle) {
+    }
 
-    public void removeKeyThread(int tid, Bundle extra) {}
+    public void removeKeyThread(int i, Bundle bundle) {
+    }
 
-    public void removeKeyThread(String threadName, Bundle extra) {}
+    public void removeKeyThread(String str, Bundle bundle) {
+    }
 
-    public void setHookKeyThread(String packageName, String threadName, int op, int pid, int[] tids) {}
+    public void setHookKeyThread(String str, String str2, int i, int i2, int[] iArr) {
+    }
 
-    public void reportEvent(int eventId, Bundle extra) {}
+    public void reportEvent(int i, Bundle bundle) {
+    }
 
-    public void registerScene(int sceneId, Object listener) {}
+    public void registerScene(int i, Object obj) {
+    }
 
-    public void unregisterScene(int sceneId, Object listener) {}
+    public void unregisterScene(int i, Object obj) {
+    }
 
-    public int osenseGetModeStatus(int mode) {
+    public int osenseGetModeStatus(int i) {
         return 0;
     }
 
@@ -51,5 +59,6 @@ public class OsenseResClient {
         return null;
     }
 
-    public void osenseSendFling(MotionEvent ev, int duration) {}
+    public void osenseSendFling(MotionEvent motionEvent, int i) {
+    }
 }

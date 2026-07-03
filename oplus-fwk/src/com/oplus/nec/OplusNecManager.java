@@ -1,17 +1,13 @@
-/*
- * Copyright (C) 2024 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.nec;
 
 import android.content.Context;
 import android.os.Bundle;
-
+/* loaded from: classes.dex */
 public class OplusNecManager implements IOplusNecManager {
     private static OplusNecManager sInstance = null;
 
-    public OplusNecManager(Context context) {}
+    public OplusNecManager(Context context) {
+    }
 
     public static OplusNecManager getInstance(Context context) {
         if (sInstance == null) {
@@ -20,42 +16,148 @@ public class OplusNecManager implements IOplusNecManager {
         return sInstance;
     }
 
-    public void notifyNwDiagnoseInitComplete() {}
-    public void broadcastNecEvent(int slotId, int eventId, Bundle data) {}
-    public void broadcastServiceStateChanged(boolean oos, int slotId) {}
-    public void broadcastDataConnect(int slotId, String type) {}
-    public void broadcastOlkKeylog(int slotId, Bundle data) {}
-    public void broadcastDataConnectResult(int slotId, String type, boolean success) {}
-    public void broadcastVolteVopsOrSettingChanged(int slotId, int event, boolean isVolteEnabled) {}
-    public void broadcastDataDisconnect(int slotId, String type) {}
-    public void broadcastDataDisconnectComplete(int slotId, String type) {}
-    public void broadcastDataCallInternetProtocolType(int slotId, int protocol) {}
-    public void broadcastNoDataIconError(int slotId, int errorcode, int protocol, String cause) {}
-    public void broadcastNoDataFlowError(int slotId, int errorcode, String mNoDataFlowReason) {}
-    public void broadcastNoDataFlowRecoveryError(int slotId, int errorcode, String recovery) {}
-    public void broadcastFastRecoveryEvent(int slotId, int errorcode, String event) {}
-    public void broadcastSlowDataFlowError(int slotId, int errorcode, String score) {}
-    public void broadcastSlowDataFlowRecovery(int slotId, int errorcode, String score) {}
-    public void broadcastGameLargeDelayError(int slotId, int errorcode, String gameError) {}
-    public void broadcastLimitState(int slotId, boolean limitState) {}
-    public void broadcastScanQrCodeStats(int slotId, int errorcode, String QrSuccess) {}
-    public void broadcastPreferredNetworkMode(int slotId, int preferredMode) {}
-    public void broadcastDataEnabledChanged(int slotId, boolean enabled) {}
-    public void broadcastLostConnectionReason(int slotId, int errorcode, int lostReason) {}
-    public void broadcastAnrEventStat(int slotId, int errorcode, String anrEventStat) {}
-    public void broadcastHangUpDelayTimer(int slotId, long millis, int csOrIms) {}
-    public void broadcastCdmaResetActiveTimer(int slotId, int networkType) {}
-    public void broadcastPreciseCallStateChanged(int slotId, int ring, int foreground, int background, int cause, int preciseCause, int disconnectState) {}
-    public void broadcastSrvccStateChanged(int slotId, int srvccState) {}
-    public void broadcastCallError(int slotId, int event, int cause, int preciseCause, String desc, boolean isImsCall, boolean isIncoming) {}
-    public void broadcastVolteCallKeylog(int slotId, int event, String desc) {}
-    public void broadcastImsRegisterState(int slotId, boolean imsRegisterState) {}
-    public void broadcastRegInfoChanged(int voiceRegState, int voiceNetworkType, int dataRegState, int dataNetworkType, int slotId) {}
-    public void broadcastImsNetworkStateChanged(int phoneId, int errorCode, String errorMessage, int regState, int imsRat) {}
-    public void broadcastScreenShare(int phoneId) {}
-    public void broadcastScreenTouch(int phoneId, int screenTouchCount, int screenTouchSuccCount) {}
-    public void broadcastOnlineMeeting(int slotId, int errorcode, String record) {}
-    public void broadcastNetworkDiagnosis(int slotId, Bundle data) {}
-    public void broadcastDispatchedSmsId(int slotId, int errorCode, long messageId, boolean isWapPush, boolean isClass0, String mPackageName) {}
-    public void broadcastDispatchedMoSmsId(int slotId, int eventId, String networkType, int rat, int errorType, int errorCode, String success) {}
+    @Override // com.oplus.nec.IOplusNecManager
+    public void notifyNwDiagnoseInitComplete() {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastNecEvent(int i, int i2, Bundle bundle) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastServiceStateChanged(boolean z, int i) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataConnect(int i, String str) {
+    }
+
+    public void broadcastOlkKeylog(int i, Bundle bundle) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataConnectResult(int i, String str, boolean z) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastVolteVopsOrSettingChanged(int i, int i2, boolean z) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataDisconnect(int i, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataDisconnectComplete(int i, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataCallInternetProtocolType(int i, int i2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastNoDataIconError(int i, int i2, int i3, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastNoDataFlowError(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastNoDataFlowRecoveryError(int i, int i2, String str) {
+    }
+
+    public void broadcastFastRecoveryEvent(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastSlowDataFlowError(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastSlowDataFlowRecovery(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastGameLargeDelayError(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastLimitState(int i, boolean z) {
+    }
+
+    public void broadcastScanQrCodeStats(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastPreferredNetworkMode(int i, int i2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDataEnabledChanged(int i, boolean z) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastLostConnectionReason(int i, int i2, int i3) {
+    }
+
+    public void broadcastAnrEventStat(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastHangUpDelayTimer(int i, long j, int i2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastCdmaResetActiveTimer(int i, int i2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastPreciseCallStateChanged(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastSrvccStateChanged(int i, int i2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastCallError(int i, int i2, int i3, int i4, String str, boolean z, boolean z2) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastVolteCallKeylog(int i, int i2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastImsRegisterState(int i, boolean z) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastRegInfoChanged(int i, int i2, int i3, int i4, int i5) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastImsNetworkStateChanged(int i, int i2, String str, int i3, int i4) {
+    }
+
+    public void broadcastScreenShare(int i) {
+    }
+
+    public void broadcastScreenTouch(int i, int i2, int i3) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastOnlineMeeting(int i, int i2, String str) {
+    }
+
+    public void broadcastNetworkDiagnosis(int i, Bundle bundle) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDispatchedSmsId(int i, int i2, long j, boolean z, boolean z2, String str) {
+    }
+
+    @Override // com.oplus.nec.IOplusNecManager
+    public void broadcastDispatchedMoSmsId(int i, int i2, String str, int i3, int i4, int i5, String str2) {
+    }
 }

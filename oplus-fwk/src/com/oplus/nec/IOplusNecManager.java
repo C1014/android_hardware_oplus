@@ -1,56 +1,113 @@
-/*
- * Copyright (C) 2024 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.nec;
 
 import android.common.IOplusCommonFeature;
 import android.common.OplusFeatureList;
 import android.os.Bundle;
-
+/* loaded from: classes.dex */
 public interface IOplusNecManager extends IOplusCommonFeature {
-    public static final IOplusNecManager DEFAULT = new IOplusNecManager() {};
+    public static final IOplusNecManager DEFAULT = new IOplusNecManager() { // from class: com.oplus.nec.IOplusNecManager.1
+    };
 
-    @Override
+    @Override // android.common.IOplusCommonFeature
     default OplusFeatureList.OplusIndex index() {
         return OplusFeatureList.OplusIndex.IOplusNecManager;
     }
 
-    @Override
+    @Override // android.common.IOplusCommonFeature
     default IOplusCommonFeature getDefault() {
         return DEFAULT;
     }
 
-    default void notifyNwDiagnoseInitComplete() {}
-    default void broadcastNecEvent(int slotId, int eventId, Bundle data) {}
-    default void broadcastServiceStateChanged(boolean oos, int slotId) {}
-    default void broadcastDataConnect(int slotId, String type) {}
-    default void broadcastDataConnectResult(int slotId, String type, boolean success) {}
-    default void broadcastVolteVopsOrSettingChanged(int slotId, int event, boolean isVolteEnabled) {}
-    default void broadcastDataDisconnect(int slotId, String type) {}
-    default void broadcastDataDisconnectComplete(int slotId, String type) {}
-    default void broadcastDataCallInternetProtocolType(int slotId, int protocol) {}
-    default void broadcastNoDataIconError(int slotId, int errorcode, int protocol, String cause) {}
-    default void broadcastNoDataFlowError(int slotId, int errorcode, String mNoDataFlowReason) {}
-    default void broadcastNoDataFlowRecoveryError(int slotId, int errorcode, String recovery) {}
-    default void broadcastSlowDataFlowError(int slotId, int errorcode, String score) {}
-    default void broadcastSlowDataFlowRecovery(int slotId, int errorcode, String score) {}
-    default void broadcastGameLargeDelayError(int slotId, int errorcode, String gameError) {}
-    default void broadcastLimitState(int slotId, boolean limitState) {}
-    default void broadcastPreferredNetworkMode(int slotId, int preferredMode) {}
-    default void broadcastDataEnabledChanged(int slotId, boolean enabled) {}
-    default void broadcastLostConnectionReason(int slotId, int errorcode, int lostReason) {}
-    default void broadcastHangUpDelayTimer(int slotId, long millis, int csOrIms) {}
-    default void broadcastCdmaResetActiveTimer(int slotId, int networkType) {}
-    default void broadcastPreciseCallStateChanged(int slotId, int ring, int foreground, int background, int cause, int preciseCause, int disconnectState) {}
-    default void broadcastSrvccStateChanged(int slotId, int srvccState) {}
-    default void broadcastCallError(int slotId, int event, int cause, int preciseCause, String desc, boolean isImsCall, boolean isIncoming) {}
-    default void broadcastVolteCallKeylog(int slotId, int event, String desc) {}
-    default void broadcastImsRegisterState(int slotId, boolean imsRegisterState) {}
-    default void broadcastRegInfoChanged(int voiceRegState, int voiceNetworkType, int dataRegState, int dataNetworkType, int slotId) {}
-    default void broadcastImsNetworkStateChanged(int phoneId, int errorCode, String errorMessage, int regState, int imsRat) {}
-    default void broadcastOnlineMeeting(int slotId, int errorcode, String record) {}
-    default void broadcastDispatchedSmsId(int slotId, int errorCode, long messageId, boolean isWapPush, boolean isClass0, String mPackageName) {}
-    default void broadcastDispatchedMoSmsId(int slotId, int eventId, String networkType, int rat, int errorType, int errorCode, String success) {}
+    default void notifyNwDiagnoseInitComplete() {
+    }
+
+    default void broadcastNecEvent(int i, int i2, Bundle bundle) {
+    }
+
+    default void broadcastServiceStateChanged(boolean z, int i) {
+    }
+
+    default void broadcastDataConnect(int i, String str) {
+    }
+
+    default void broadcastDataConnectResult(int i, String str, boolean z) {
+    }
+
+    default void broadcastVolteVopsOrSettingChanged(int i, int i2, boolean z) {
+    }
+
+    default void broadcastDataDisconnect(int i, String str) {
+    }
+
+    default void broadcastDataDisconnectComplete(int i, String str) {
+    }
+
+    default void broadcastDataCallInternetProtocolType(int i, int i2) {
+    }
+
+    default void broadcastNoDataIconError(int i, int i2, int i3, String str) {
+    }
+
+    default void broadcastNoDataFlowError(int i, int i2, String str) {
+    }
+
+    default void broadcastNoDataFlowRecoveryError(int i, int i2, String str) {
+    }
+
+    default void broadcastSlowDataFlowError(int i, int i2, String str) {
+    }
+
+    default void broadcastSlowDataFlowRecovery(int i, int i2, String str) {
+    }
+
+    default void broadcastGameLargeDelayError(int i, int i2, String str) {
+    }
+
+    default void broadcastLimitState(int i, boolean z) {
+    }
+
+    default void broadcastPreferredNetworkMode(int i, int i2) {
+    }
+
+    default void broadcastDataEnabledChanged(int i, boolean z) {
+    }
+
+    default void broadcastLostConnectionReason(int i, int i2, int i3) {
+    }
+
+    default void broadcastHangUpDelayTimer(int i, long j, int i2) {
+    }
+
+    default void broadcastCdmaResetActiveTimer(int i, int i2) {
+    }
+
+    default void broadcastPreciseCallStateChanged(int i, int i2, int i3, int i4, int i5, int i6, int i7) {
+    }
+
+    default void broadcastSrvccStateChanged(int i, int i2) {
+    }
+
+    default void broadcastCallError(int i, int i2, int i3, int i4, String str, boolean z, boolean z2) {
+    }
+
+    default void broadcastVolteCallKeylog(int i, int i2, String str) {
+    }
+
+    default void broadcastImsRegisterState(int i, boolean z) {
+    }
+
+    default void broadcastRegInfoChanged(int i, int i2, int i3, int i4, int i5) {
+    }
+
+    default void broadcastImsNetworkStateChanged(int i, int i2, String str, int i3, int i4) {
+    }
+
+    default void broadcastOnlineMeeting(int i, int i2, String str) {
+    }
+
+    default void broadcastDispatchedSmsId(int i, int i2, long j, boolean z, boolean z2, String str) {
+    }
+
+    default void broadcastDispatchedMoSmsId(int i, int i2, String str, int i3, int i4, int i5, String str2) {
+    }
 }

@@ -1,26 +1,20 @@
-/*
- * Copyright (C) 2024 The LineageOS Project
- * SPDX-License-Identifier: Apache-2.0
- */
-
 package com.oplus.ims.stub;
 
 import android.content.Context;
-
 import com.oplus.ims.IImsExt;
-
 import java.util.concurrent.Executor;
-
+/* loaded from: classes.dex */
 public class ImsServiceControllerExt {
-    private final ImsExtStub mImsExtStub;
+    private final ImsExtStub mImsExtStub = new ImsExtStub();
+
+    /* loaded from: classes.dex */
+    public static class ImsExtStub extends IImsExt.Stub {
+    }
 
     public ImsServiceControllerExt(Context context, Executor executor) {
-        mImsExtStub = new ImsExtStub();
     }
 
     public IImsExt getIImsExt() {
-        return mImsExtStub;
+        return this.mImsExtStub;
     }
-
-    public static class ImsExtStub extends IImsExt.Stub {}
 }
